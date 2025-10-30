@@ -185,7 +185,6 @@ a {
     min-height: 51px;
     margin-left: 150px;
     margin-top: 18px;
-
 }
 
 .lots {
@@ -357,8 +356,7 @@ a {
     margin-bottom: 100px;
     align-self: flex-start;
     line-height: 24px;
-    gap: 5px;
-    
+    gap: 5px;    
 }
 
 .text {
